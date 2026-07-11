@@ -1443,6 +1443,102 @@ button { cursor: pointer; border: none; background: none; font: inherit; color: 
 }
 .contact-icon { flex-shrink: 0; }
 
+/* ── WhatsApp Button — Executive Mode ── */
+.contact-link--whatsapp {
+  /* Distinct from plain links: WhatsApp green accent, elevated prominence */
+  color: #fff;
+  background: linear-gradient(135deg, #25D366 0%, #1ebe5d 100%);
+  border-color: transparent;
+  box-shadow: 0 4px 18px rgba(37, 211, 102, 0.28);
+  position: relative;
+  overflow: hidden;
+}
+/* Shimmer sweep on idle */
+.contact-link--whatsapp::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    100deg,
+    transparent 20%,
+    rgba(255, 255, 255, 0.15) 50%,
+    transparent 80%
+  );
+  transform: translateX(-100%);
+  transition: transform 0.55s ease;
+}
+.contact-link--whatsapp:hover::before {
+  transform: translateX(100%);
+}
+.contact-link--whatsapp:hover {
+  color: #fff;
+  background: linear-gradient(135deg, #20c25a 0%, #17a84f 100%);
+  border-color: transparent;
+  box-shadow: 0 8px 28px rgba(37, 211, 102, 0.46);
+  transform: translateY(-4px);
+}
+.contact-link--whatsapp .whatsapp-icon {
+  filter: drop-shadow(0 0 3px rgba(255, 255, 255, 0.3));
+}
+
+/* Label visibility — exec shows text, term label hidden */
+.wa-label-exec { display: inline; }
+.wa-label-term { display: none; }
+
+/* ── WhatsApp Button — Terminal Mode ── */
+[data-theme="terminal"] .contact-link--whatsapp {
+  /* Monospace block-border command-prompt style */
+  background: transparent;
+  color: #00FF00;
+  border: 1.5px solid #00FF00;
+  border-radius: 4px;              /* sharp corners — no pill in terminal */
+  font-family: var(--font-mono);
+  font-size: 0.85rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  padding: 13px 22px;
+  box-shadow:
+    0 0 8px  rgba(0, 255, 0, 0.45),
+    0 0 20px rgba(0, 255, 0, 0.2),
+    inset 0 0 12px rgba(0, 255, 0, 0.04);
+  animation: waPulseGlow 2.2s ease-in-out infinite;
+}
+[data-theme="terminal"] .contact-link--whatsapp::before {
+  display: none;   /* suppress exec shimmer */
+}
+[data-theme="terminal"] .contact-link--whatsapp:hover {
+  background: rgba(0, 255, 0, 0.1);
+  color: #00FF00;
+  border-color: #00FF00;
+  box-shadow:
+    0 0 14px rgba(0, 255, 0, 0.7),
+    0 0 36px rgba(0, 255, 0, 0.35),
+    inset 0 0 18px rgba(0, 255, 0, 0.08);
+  transform: translateY(-2px);
+  animation: none; /* freeze pulse on hover — full glow instead */
+}
+/* Swap visible labels in terminal mode */
+[data-theme="terminal"] .wa-label-exec { display: none; }
+[data-theme="terminal"] .wa-label-term { display: inline; }
+/* Hide the WhatsApp icon in terminal — text-only prompt feel */
+[data-theme="terminal"] .whatsapp-icon  { display: none; }
+
+/* Pulsating neon glow keyframe */
+@keyframes waPulseGlow {
+  0%, 100% {
+    box-shadow:
+      0 0 6px  rgba(0, 255, 0, 0.4),
+      0 0 16px rgba(0, 255, 0, 0.15);
+  }
+  50% {
+    box-shadow:
+      0 0 14px rgba(0, 255, 0, 0.75),
+      0 0 32px rgba(0, 255, 0, 0.35),
+      0 0 60px rgba(0, 255, 0, 0.12);
+  }
+}
+
 .footer-bottom {
   display: flex;
   align-items: center;
