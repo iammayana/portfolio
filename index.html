@@ -1,0 +1,941 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="executive">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="iammayana — Full-Stack Engineer, Veteran Web Architect, and Blockchain Technical Specialist. Available for Core Engineering, Enterprise Architecture, or High-Stakes Consulting." />
+  <meta name="author" content="iammayana" />
+  <meta property="og:title" content="iammayana // Core Engineer" />
+  <meta property="og:description" content="Full-Stack Engineer. Veteran Web Architect. Blockchain Technical Specialist." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://iammayana.github.io/portfolio" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="iammayana // Core Engineer" />
+  <meta name="robots" content="index, follow" />
+  <title>iammayana // Core Engineer</title>
+
+  <!-- Preconnect for Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Fira+Code:wght@300;400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+
+  <!-- ═══════════════════════════════════════════════
+       HEADER / NAVIGATION
+  ═══════════════════════════════════════════════ -->
+  <header id="site-header" class="site-header" role="banner">
+    <nav class="nav-container" aria-label="Primary navigation">
+
+      <!-- Logo -->
+      <a href="#hero" class="nav-logo" aria-label="iammayana — go to top">
+        <span class="logo-primary">iammayana</span>
+        <span class="logo-slash">&nbsp;//</span>
+      </a>
+
+      <!-- Desktop Nav Links -->
+      <ul class="nav-links" role="list">
+        <li><a href="#roots"    class="nav-link" data-section="roots">Roots</a></li>
+        <li><a href="#projects" class="nav-link" data-section="projects">Projects</a></li>
+        <li><a href="#skills"   class="nav-link" data-section="skills">Skills</a></li>
+        <li><a href="#contact"  class="nav-link" data-section="contact">Contact</a></li>
+      </ul>
+
+      <!-- Dual-Identity Theme Toggle -->
+      <div class="theme-toggle-wrapper" aria-label="Theme switcher">
+        <span class="toggle-label toggle-exec" aria-hidden="true">EXEC</span>
+        <button
+          id="theme-toggle"
+          class="theme-toggle"
+          role="switch"
+          aria-checked="false"
+          aria-label="Switch to Terminal mode"
+          title="Switch theme"
+        >
+          <span class="toggle-track" aria-hidden="true">
+            <span class="toggle-thumb"></span>
+          </span>
+        </button>
+        <span class="toggle-label toggle-term" aria-hidden="true">ROOT</span>
+      </div>
+
+      <!-- Mobile Hamburger -->
+      <button
+        id="mobile-menu-btn"
+        class="mobile-menu-btn"
+        aria-label="Open navigation menu"
+        aria-expanded="false"
+        aria-controls="mobile-nav"
+      >
+        <span class="ham-bar"></span>
+        <span class="ham-bar"></span>
+        <span class="ham-bar"></span>
+      </button>
+    </nav>
+
+    <!-- Mobile Drawer -->
+    <div id="mobile-nav" class="mobile-nav" aria-hidden="true" role="dialog" aria-label="Mobile navigation">
+      <ul role="list">
+        <li><a href="#roots"    class="nav-link mobile-nav-link">Roots</a></li>
+        <li><a href="#projects" class="nav-link mobile-nav-link">Projects</a></li>
+        <li><a href="#skills"   class="nav-link mobile-nav-link">Skills</a></li>
+        <li><a href="#contact"  class="nav-link mobile-nav-link">Contact</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main id="main-content">
+
+    <!-- ═══════════════════════════════════════════════
+         HERO SECTION
+    ═══════════════════════════════════════════════ -->
+    <section id="hero" class="hero-section" aria-label="Hero introduction">
+
+      <!-- ── EXECUTIVE HERO ── -->
+      <div class="hero-exec" id="hero-exec">
+        <!-- Background mesh / particles -->
+        <div class="hero-mesh" aria-hidden="true">
+          <div class="mesh-orb mesh-orb--1"></div>
+          <div class="mesh-orb mesh-orb--2"></div>
+          <div class="mesh-orb mesh-orb--3"></div>
+        </div>
+
+        <div class="hero-exec-inner">
+          <!-- Left: Text -->
+          <div class="hero-text">
+            <div class="hero-badge" aria-label="Availability status">
+              <span class="badge-pulse" aria-hidden="true"></span>
+              Available for Consulting
+            </div>
+
+            <h1 class="hero-name" id="hero-name">
+              <span class="name-iam">iam</span><span class="name-mayana">mayana</span>
+            </h1>
+            <p class="hero-role">// Core Engineer</p>
+
+            <p class="hero-headline">
+              Full-Stack Engineer.<br />
+              <span class="headline-accent">Veteran Web Architect.</span><br />
+              Blockchain Technical Specialist.
+            </p>
+
+            <p class="hero-sub">
+              Building enterprise-grade systems from protocol layer to production.
+              15+ years engineering complex, high-throughput infrastructure across
+              Fintech, Web3, and EdTech.
+            </p>
+
+            <div class="hero-ctas">
+              <a href="#projects" class="btn btn--primary" id="cta-projects">
+                View Projects
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                  <path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+              </a>
+              <a href="#contact" class="btn btn--ghost" id="cta-hire">Hire Me</a>
+            </div>
+
+            <div class="hero-stats" aria-label="Career statistics">
+              <div class="stat-item">
+                <span class="stat-num">15+</span>
+                <span class="stat-label">Years Engineering</span>
+              </div>
+              <div class="stat-divider" aria-hidden="true"></div>
+              <div class="stat-item">
+                <span class="stat-num">3</span>
+                <span class="stat-label">Core Domains</span>
+              </div>
+              <div class="stat-divider" aria-hidden="true"></div>
+              <div class="stat-item">
+                <span class="stat-num">∞</span>
+                <span class="stat-label">Problems Solved</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right: Visual -->
+          <div class="hero-visual" aria-hidden="true">
+            <!-- Central Avatar Ring -->
+            <div class="avatar-ring">
+              <div class="avatar-inner">
+                <svg class="avatar-svg" viewBox="0 0 180 180" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                  <defs>
+                    <linearGradient id="avatarG1" x1="0" y1="0" x2="180" y2="180" gradientUnits="userSpaceOnUse">
+                      <stop stop-color="#00D4FF" stop-opacity="0.9"/>
+                      <stop offset="1" stop-color="#7C3AED" stop-opacity="0.9"/>
+                    </linearGradient>
+                    <linearGradient id="avatarG2" x1="0" y1="0" x2="180" y2="180" gradientUnits="userSpaceOnUse">
+                      <stop stop-color="#7C3AED" stop-opacity="0.3"/>
+                      <stop offset="1" stop-color="#00D4FF" stop-opacity="0.1"/>
+                    </linearGradient>
+                    <clipPath id="hexClip">
+                      <polygon points="90,8 162,48 162,132 90,172 18,132 18,48"/>
+                    </clipPath>
+                  </defs>
+                  <!-- Hex background fill -->
+                  <polygon points="90,8 162,48 162,132 90,172 18,132 18,48" fill="url(#avatarG2)"/>
+                  <!-- Hex border -->
+                  <polygon points="90,8 162,48 162,132 90,172 18,132 18,48" stroke="url(#avatarG1)" stroke-width="1.5" fill="none"/>
+                  <!-- Inner hex -->
+                  <polygon points="90,30 145,62 145,118 90,150 35,118 35,62" stroke="url(#avatarG1)" stroke-width="0.8" fill="none" opacity="0.5"/>
+                  <!-- Circuit nodes -->
+                  <circle cx="90" cy="30"  r="3" fill="url(#avatarG1)"/>
+                  <circle cx="145" cy="62" r="3" fill="url(#avatarG1)"/>
+                  <circle cx="145" cy="118" r="3" fill="url(#avatarG1)"/>
+                  <circle cx="90" cy="150" r="3" fill="url(#avatarG1)"/>
+                  <circle cx="35" cy="118" r="3" fill="url(#avatarG1)"/>
+                  <circle cx="35" cy="62"  r="3" fill="url(#avatarG1)"/>
+                  <!-- Center group: IM initials -->
+                  <text x="90" y="102" text-anchor="middle" font-family="Inter, system-ui" font-size="40" font-weight="800" fill="url(#avatarG1)" letter-spacing="-2">IM</text>
+                  <text x="90" y="120" text-anchor="middle" font-family="Fira Code, monospace" font-size="9" fill="#00D4FF" opacity="0.7" letter-spacing="3">CORE.ENG</text>
+                  <!-- Decorative cross-hairs -->
+                  <line x1="90" y1="8"   x2="90"  y2="30"  stroke="url(#avatarG1)" stroke-width="0.8" opacity="0.6"/>
+                  <line x1="90" y1="150" x2="90"  y2="172" stroke="url(#avatarG1)" stroke-width="0.8" opacity="0.6"/>
+                  <line x1="18" y1="48"  x2="35"  y2="62"  stroke="url(#avatarG1)" stroke-width="0.8" opacity="0.6"/>
+                  <line x1="145" y1="118" x2="162" y2="132" stroke="url(#avatarG1)" stroke-width="0.8" opacity="0.6"/>
+                  <line x1="162" y1="48"  x2="145" y2="62"  stroke="url(#avatarG1)" stroke-width="0.8" opacity="0.6"/>
+                  <line x1="18" y1="132"  x2="35"  y2="118" stroke="url(#avatarG1)" stroke-width="0.8" opacity="0.6"/>
+                </svg>
+              </div>
+            </div>
+
+            <!-- Floating Domain Cards -->
+            <div class="float-card float-card--1" aria-hidden="true">
+              <span class="fc-icon">
+                <svg width="18" height="18" viewBox="0 0 18 18" fill="none">
+                  <polygon points="9,1.5 16.5,5.5 16.5,12.5 9,16.5 1.5,12.5 1.5,5.5" stroke="currentColor" stroke-width="1.3"/>
+                </svg>
+              </span>
+              <div class="fc-text">
+                <span class="fc-title">Blockchain</span>
+                <span class="fc-sub">P2P · DeFi · Mining</span>
+              </div>
+            </div>
+            <div class="float-card float-card--2" aria-hidden="true">
+              <span class="fc-icon">
+                <svg width="18" height="18" viewBox="0 0 18 18" fill="none">
+                  <rect x="2" y="6" width="14" height="10" rx="1.5" stroke="currentColor" stroke-width="1.3"/>
+                  <path d="M6 6V5a3 3 0 0 1 6 0v1" stroke="currentColor" stroke-width="1.3" stroke-linecap="round"/>
+                </svg>
+              </span>
+              <div class="fc-text">
+                <span class="fc-title">Fintech</span>
+                <span class="fc-sub">Escrow · Payments · Audit</span>
+              </div>
+            </div>
+            <div class="float-card float-card--3" aria-hidden="true">
+              <span class="fc-icon">
+                <svg width="18" height="18" viewBox="0 0 18 18" fill="none">
+                  <path d="M9 2.5L2 7l7 4 7-4-7-4.5z" stroke="currentColor" stroke-width="1.3" stroke-linejoin="round"/>
+                  <path d="M4 10v4c0 1.5 2.5 3 5 3s5-1.5 5-3v-4" stroke="currentColor" stroke-width="1.3" stroke-linecap="round"/>
+                </svg>
+              </span>
+              <div class="fc-text">
+                <span class="fc-title">EdTech</span>
+                <span class="fc-sub">SIS · LMS · GPA Engine</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div><!-- /hero-exec -->
+
+      <!-- ── TERMINAL HERO ── -->
+      <div class="hero-term" id="hero-term" aria-live="polite">
+        <!-- CRT Scanline Overlay -->
+        <div class="scanlines" aria-hidden="true"></div>
+
+        <div class="hero-term-inner">
+          <!-- Terminal Window Chrome -->
+          <div class="term-window" role="region" aria-label="Interactive terminal">
+            <div class="term-titlebar" aria-hidden="true">
+              <div class="term-dots">
+                <span class="dot dot--red"   title="Close"></span>
+                <span class="dot dot--yellow" title="Minimize"></span>
+                <span class="dot dot--green"  title="Maximize"></span>
+              </div>
+              <span class="term-title">root@iammayana:~</span>
+              <span class="term-badge">SSH</span>
+            </div>
+            <div class="term-body" id="term-body">
+              <!-- Lines injected by TypewriterEngine -->
+            </div>
+            <div class="term-input-row" aria-hidden="true">
+              <span class="term-prompt">root@iammayana:~# </span>
+              <span class="term-cursor-block" id="term-cursor">█</span>
+            </div>
+          </div>
+
+          <!-- Terminal CTAs -->
+          <div class="term-ctas">
+            <a href="#projects" class="btn btn--term-primary" id="cta-term-projects">
+              ./explore_projects.sh
+            </a>
+            <a href="#contact" class="btn btn--term-ghost" id="cta-term-contact">
+              ./contact.sh --open
+            </a>
+          </div>
+        </div>
+      </div><!-- /hero-term -->
+
+    </section><!-- /hero -->
+
+
+    <!-- ═══════════════════════════════════════════════
+         ROOTS — ORIGIN TIMELINE
+    ═══════════════════════════════════════════════ -->
+    <section id="roots" class="section roots-section" aria-labelledby="roots-heading">
+      <div class="section-container">
+
+        <header class="section-header">
+          <span class="section-eyebrow">Origin Story</span>
+          <h2 id="roots-heading" class="section-title">The Engineering Roots</h2>
+          <p class="section-desc">
+            From mobile-era hacking to enterprise production systems — a chronological map
+            of an authentic, deep engineering journey.
+          </p>
+        </header>
+
+        <div class="timeline" role="list" aria-label="Engineering history timeline">
+          <div class="timeline-spine" aria-hidden="true"></div>
+
+          <!-- ── NODE 1: Wapka.mobi Era ── -->
+          <article class="tl-node tl-node--left" role="listitem" data-tl-delay="0">
+            <div class="tl-dot-wrapper" aria-hidden="true">
+              <div class="tl-dot">
+                <svg width="22" height="22" viewBox="0 0 22 22" fill="none" aria-hidden="true">
+                  <circle cx="11" cy="11" r="9" stroke="currentColor" stroke-width="1.5"/>
+                  <circle cx="11" cy="11" r="4" fill="currentColor"/>
+                </svg>
+              </div>
+            </div>
+            <div class="tl-card">
+              <div class="tl-card-top">
+                <span class="tl-year">2008 – 2011</span>
+                <div class="tl-icon" aria-hidden="true">
+                  <svg width="26" height="26" viewBox="0 0 26 26" fill="none">
+                    <rect x="6" y="1" width="14" height="24" rx="3" stroke="currentColor" stroke-width="1.4"/>
+                    <circle cx="13" cy="21" r="1.5" fill="currentColor"/>
+                    <line x1="9" y1="5" x2="17" y2="5" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/>
+                    <rect x="9" y="9" width="8" height="8" rx="1" stroke="currentColor" stroke-width="1"/>
+                  </svg>
+                </div>
+              </div>
+              <h3 class="tl-title">The Wapka.mobi Era</h3>
+              <p class="tl-body">
+                Before responsive frameworks existed, I was architecting mobile-first experiences on
+                Wapka's WAPML platform — wrestling with WAP gateways, server-side rendering constraints,
+                and the brutal bandwidth limitations of early mobile web. Built, iterated, and deployed
+                full community portals on devices that barely had 2G. This was the foundational crucible
+                of engineering under constraint: ship features that work on a Nokia 3310 or ship nothing.
+              </p>
+              <div class="tl-tags" aria-label="Technologies used">
+                <span class="tag">WAPML</span>
+                <span class="tag">Mobile-First</span>
+                <span class="tag">WAP Gateway</span>
+                <span class="tag">Server-Side Logic</span>
+                <span class="tag">Low-Bandwidth UX</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- ── NODE 2: Network & Protocol Hacking ── -->
+          <article class="tl-node tl-node--right" role="listitem" data-tl-delay="120">
+            <div class="tl-dot-wrapper" aria-hidden="true">
+              <div class="tl-dot">
+                <svg width="22" height="22" viewBox="0 0 22 22" fill="none" aria-hidden="true">
+                  <circle cx="11" cy="11" r="9" stroke="currentColor" stroke-width="1.5"/>
+                  <circle cx="11" cy="11" r="4" fill="currentColor"/>
+                </svg>
+              </div>
+            </div>
+            <div class="tl-card">
+              <div class="tl-card-top">
+                <span class="tl-year">2011 – 2014</span>
+                <div class="tl-icon" aria-hidden="true">
+                  <svg width="26" height="26" viewBox="0 0 26 26" fill="none">
+                    <circle cx="13" cy="4"  r="3" stroke="currentColor" stroke-width="1.4"/>
+                    <circle cx="4"  cy="21" r="3" stroke="currentColor" stroke-width="1.4"/>
+                    <circle cx="22" cy="21" r="3" stroke="currentColor" stroke-width="1.4"/>
+                    <line x1="13" y1="7"  x2="5.5"  y2="18.5" stroke="currentColor" stroke-width="1.4"/>
+                    <line x1="13" y1="7"  x2="20.5" y2="18.5" stroke="currentColor" stroke-width="1.4"/>
+                    <line x1="7"  y1="21" x2="19"   y2="21"   stroke="currentColor" stroke-width="1.4"/>
+                  </svg>
+                </div>
+              </div>
+              <h3 class="tl-title">Network &amp; Protocol Hacking</h3>
+              <p class="tl-body">
+                Went deep into the protocol stack before reading a textbook about it. Built custom
+                Bluetooth FTP pipelines for cellular APN routing — understanding TCP/IP at the packet
+                level through raw experimentation. Reverse-engineered and modified Opera Mini's
+                request-header signature to spoof APN access patterns, enabling free-browsing
+                configurations across multiple carrier networks. Pure applied systems thinking: if the
+                protocol has a gap, it can be shaped.
+              </p>
+              <div class="tl-tags" aria-label="Technologies used">
+                <span class="tag">TCP/IP</span>
+                <span class="tag">Bluetooth FTP</span>
+                <span class="tag">APN Routing</span>
+                <span class="tag">Protocol Engineering</span>
+                <span class="tag">Opera Mini</span>
+                <span class="tag">Header Spoofing</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- ── NODE 3: Naijagifted.com ── -->
+          <article class="tl-node tl-node--left" role="listitem" data-tl-delay="240">
+            <div class="tl-dot-wrapper" aria-hidden="true">
+              <div class="tl-dot">
+                <svg width="22" height="22" viewBox="0 0 22 22" fill="none" aria-hidden="true">
+                  <circle cx="11" cy="11" r="9" stroke="currentColor" stroke-width="1.5"/>
+                  <circle cx="11" cy="11" r="4" fill="currentColor"/>
+                </svg>
+              </div>
+            </div>
+            <div class="tl-card">
+              <div class="tl-card-top">
+                <span class="tl-year">2014 – 2019</span>
+                <div class="tl-icon" aria-hidden="true">
+                  <svg width="26" height="26" viewBox="0 0 26 26" fill="none">
+                    <circle cx="13" cy="13" r="10" stroke="currentColor" stroke-width="1.4"/>
+                    <ellipse cx="13" cy="13" rx="4.5" ry="10" stroke="currentColor" stroke-width="1.4"/>
+                    <line x1="3"  y1="13" x2="23" y2="13" stroke="currentColor" stroke-width="1.4"/>
+                    <line x1="5"  y1="8"  x2="21" y2="8"  stroke="currentColor" stroke-width="0.9"/>
+                    <line x1="5"  y1="18" x2="21" y2="18" stroke="currentColor" stroke-width="0.9"/>
+                  </svg>
+                </div>
+              </div>
+              <h3 class="tl-title">Naijagifted.com</h3>
+              <p class="tl-body">
+                Designed, built, and scaled a high-traffic Nigerian entertainment community hub from
+                scratch. Self-hosted infrastructure handling concurrent forum threads, user authentication,
+                media streaming, and an entertainment asset distribution layer — all managed under live
+                production pressure. Handled server provisioning, DDoS mitigation, database query
+                optimization, and community moderation tooling. First real experience of enterprise-scale
+                responsibility: every config decision cost money or users.
+              </p>
+              <div class="tl-tags" aria-label="Technologies used">
+                <span class="tag">Self-Hosted Infra</span>
+                <span class="tag">Forum Engine</span>
+                <span class="tag">CDN Architecture</span>
+                <span class="tag">DDoS Mitigation</span>
+                <span class="tag">Community Platform</span>
+                <span class="tag">Media Streaming</span>
+              </div>
+            </div>
+          </article>
+
+        </div><!-- /timeline -->
+      </div>
+    </section><!-- /roots -->
+
+
+    <!-- ═══════════════════════════════════════════════
+         ENTERPRISE PROJECTS MATRIX
+    ═══════════════════════════════════════════════ -->
+    <section id="projects" class="section projects-section" aria-labelledby="projects-heading">
+      <div class="section-container">
+
+        <header class="section-header">
+          <span class="section-eyebrow">Enterprise Work</span>
+          <h2 id="projects-heading" class="section-title">Projects Matrix</h2>
+          <p class="section-desc">
+            Enterprise-grade systems built for production scale, financial precision,
+            and institutional reliability.
+          </p>
+        </header>
+
+        <!-- Filter Bar -->
+        <div
+          class="filter-bar"
+          role="tablist"
+          aria-label="Filter projects by domain"
+        >
+          <button class="filter-btn active" data-filter="all"     role="tab" aria-selected="true"  id="tab-all">All</button>
+          <button class="filter-btn"        data-filter="fintech" role="tab" aria-selected="false" id="tab-fintech">Fintech</button>
+          <button class="filter-btn"        data-filter="web3"    role="tab" aria-selected="false" id="tab-web3">Web3</button>
+          <button class="filter-btn"        data-filter="edtech"  role="tab" aria-selected="false" id="tab-edtech">EdTech</button>
+        </div>
+
+        <!-- Project Cards Grid -->
+        <div class="projects-grid" role="tabpanel" aria-labelledby="tab-all" id="projects-panel">
+
+          <!-- ── Card A: Escrow ── -->
+          <article
+            class="project-card"
+            data-tags="fintech"
+            role="article"
+            aria-labelledby="proj-escrow-title"
+            tabindex="0"
+          >
+            <div class="card-stripe card-stripe--fintech" aria-hidden="true"></div>
+            <div class="card-header-row">
+              <div class="card-icon card-icon--fintech" aria-hidden="true">
+                <svg width="28" height="28" viewBox="0 0 28 28" fill="none">
+                  <rect x="5" y="9" width="18" height="14" rx="2" stroke="currentColor" stroke-width="1.4"/>
+                  <path d="M9 9V7a5 5 0 0 1 10 0v2" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/>
+                  <circle cx="14" cy="16" r="2" fill="currentColor"/>
+                  <line x1="14" y1="18" x2="14" y2="20" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/>
+                </svg>
+              </div>
+              <div class="card-tags-row">
+                <span class="card-tag card-tag--fintech">Fintech</span>
+              </div>
+            </div>
+            <div class="card-body">
+              <h3 class="card-title" id="proj-escrow-title">
+                Enterprise-Grade Escrow Web Application
+              </h3>
+              <p class="card-desc">
+                Programmatic multi-party dispute resolution engine with bulletproof
+                transaction locking mechanisms. Built immutable audit logging, real-time
+                balance reconciliation, and role-based authorization across Buyer, Seller,
+                Arbitrator, and Admin actors. Zero-downtime financial state transitions
+                guaranteed by atomic DB operations and pessimistic locking strategies.
+              </p>
+              <ul class="card-tech" aria-label="Technical features">
+                <li class="tech-chip">Multi-Party Auth</li>
+                <li class="tech-chip">Atomic Transactions</li>
+                <li class="tech-chip">Immutable Logging</li>
+                <li class="tech-chip">Dispute Resolution Engine</li>
+                <li class="tech-chip">Role-Based Access Control</li>
+              </ul>
+            </div>
+            <div class="card-footer">
+              <a href="#contact" class="card-cta">Discuss This Project
+                <svg width="14" height="14" viewBox="0 0 14 14" fill="none" aria-hidden="true">
+                  <path d="M2 7h10M8 3l4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+              </a>
+            </div>
+          </article>
+
+          <!-- ── Card B: University SIS / LMS ── -->
+          <article
+            class="project-card"
+            data-tags="edtech"
+            role="article"
+            aria-labelledby="proj-sis-title"
+            tabindex="0"
+          >
+            <div class="card-stripe card-stripe--edtech" aria-hidden="true"></div>
+            <div class="card-header-row">
+              <div class="card-icon card-icon--edtech" aria-hidden="true">
+                <svg width="28" height="28" viewBox="0 0 28 28" fill="none">
+                  <path d="M14 4L2 11l12 7 12-7-12-7z" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"/>
+                  <path d="M6 15v6c0 2.5 3.5 4.5 8 4.5s8-2 8-4.5v-6" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/>
+                  <line x1="22" y1="11" x2="22" y2="18" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/>
+                </svg>
+              </div>
+              <div class="card-tags-row">
+                <span class="card-tag card-tag--edtech">EdTech</span>
+              </div>
+            </div>
+            <div class="card-body">
+              <h3 class="card-title" id="proj-sis-title">
+                University SIS &amp; LMS Portals
+              </h3>
+              <p class="card-desc">
+                High-throughput Student Information Systems paired with a complete Learning
+                Management Engine. Architected complex grading logic with GPA computation
+                engines, course registration workflows, examination scheduling, and multi-tier
+                role-based permissions spanning Students, Lecturers, HODs, and Admins.
+                Engineered to serve thousands of concurrent academic users without query degradation.
+              </p>
+              <ul class="card-tech" aria-label="Technical features">
+                <li class="tech-chip">GPA Computation Engine</li>
+                <li class="tech-chip">Role Hierarchy</li>
+                <li class="tech-chip">Course Registration</li>
+                <li class="tech-chip">Exam Scheduler</li>
+                <li class="tech-chip">High-Concurrency Reads</li>
+              </ul>
+            </div>
+            <div class="card-footer">
+              <a href="#contact" class="card-cta">Discuss This Project
+                <svg width="14" height="14" viewBox="0 0 14 14" fill="none" aria-hidden="true">
+                  <path d="M2 7h10M8 3l4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+              </a>
+            </div>
+          </article>
+
+          <!-- ── Card C: Crypto / Blockchain ── -->
+          <article
+            class="project-card"
+            data-tags="web3"
+            role="article"
+            aria-labelledby="proj-crypto-title"
+            tabindex="0"
+          >
+            <div class="card-stripe card-stripe--web3" aria-hidden="true"></div>
+            <div class="card-header-row">
+              <div class="card-icon card-icon--web3" aria-hidden="true">
+                <svg width="28" height="28" viewBox="0 0 28 28" fill="none">
+                  <polygon points="14,2 26,9 26,21 14,28 2,21 2,9" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"/>
+                  <polygon points="14,8 20,12 20,18 14,22 8,18 8,12" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"/>
+                  <circle cx="14" cy="15" r="2" fill="currentColor"/>
+                </svg>
+              </div>
+              <div class="card-tags-row">
+                <span class="card-tag card-tag--web3">Web3</span>
+              </div>
+            </div>
+            <div class="card-body">
+              <h3 class="card-title" id="proj-crypto-title">
+                Crypto &amp; Blockchain Execution Protocols
+              </h3>
+              <p class="card-desc">
+                Domain expertise spanning P2P trading escrow smart-contract architectures,
+                automated mining cluster orchestration, and programmatic Futures/Spot trading
+                execution engines. Built custom on-chain verification layers, wallet integration
+                flows, and algorithmic order-routing logic with sub-second execution targeting
+                on major CEX/DEX exchange APIs.
+              </p>
+              <ul class="card-tech" aria-label="Technical features">
+                <li class="tech-chip">P2P Escrow</li>
+                <li class="tech-chip">Mining Clusters</li>
+                <li class="tech-chip">Futures Execution Engine</li>
+                <li class="tech-chip">Smart Contracts</li>
+                <li class="tech-chip">Exchange API Integration</li>
+              </ul>
+            </div>
+            <div class="card-footer">
+              <a href="#contact" class="card-cta">Discuss This Project
+                <svg width="14" height="14" viewBox="0 0 14 14" fill="none" aria-hidden="true">
+                  <path d="M2 7h10M8 3l4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+              </a>
+            </div>
+          </article>
+
+        </div><!-- /projects-grid -->
+      </div>
+    </section><!-- /projects -->
+
+
+    <!-- ═══════════════════════════════════════════════
+         CORE SKILLS & SPECIALTIES
+    ═══════════════════════════════════════════════ -->
+    <section id="skills" class="section skills-section" aria-labelledby="skills-heading">
+      <div class="section-container">
+
+        <header class="section-header">
+          <span class="section-eyebrow">Competencies</span>
+          <h2 id="skills-heading" class="section-title">Core Skills &amp; Specialties</h2>
+          <p class="section-desc">
+            Deep technical mastery across the full stack — from network protocol
+            to cloud deployment.
+          </p>
+        </header>
+
+        <div class="skills-grid">
+
+          <!-- ── Cluster 1: Backend ── -->
+          <div class="skill-cluster" data-sk-delay="0">
+            <div class="cluster-icon" aria-hidden="true">
+              <svg width="32" height="32" viewBox="0 0 32 32" fill="none">
+                <rect x="3"  y="7"  width="26" height="6" rx="2" stroke="currentColor" stroke-width="1.4"/>
+                <rect x="3"  y="18" width="26" height="6" rx="2" stroke="currentColor" stroke-width="1.4"/>
+                <circle cx="8"  cy="10" r="1.5" fill="currentColor"/>
+                <circle cx="8"  cy="21" r="1.5" fill="currentColor"/>
+                <circle cx="13" cy="10" r="1.5" fill="currentColor"/>
+                <circle cx="13" cy="21" r="1.5" fill="currentColor"/>
+                <line x1="20" y1="10" x2="26" y2="10" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"/>
+                <line x1="20" y1="21" x2="26" y2="21" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"/>
+              </svg>
+            </div>
+            <h3 class="cluster-title">High-Concurrency Backend Systems</h3>
+            <ul class="skill-list">
+              <li class="skill-item">
+                <div class="skill-label-row">
+                  <span class="skill-name">API Architecture &amp; Design</span>
+                  <span class="skill-pct">95%</span>
+                </div>
+                <div class="skill-track" role="progressbar" aria-valuenow="95" aria-valuemin="0" aria-valuemax="100" aria-label="API Architecture 95%">
+                  <div class="skill-bar" data-width="95"></div>
+                </div>
+              </li>
+              <li class="skill-item">
+                <div class="skill-label-row">
+                  <span class="skill-name">Database Optimization (SQL/NoSQL)</span>
+                  <span class="skill-pct">90%</span>
+                </div>
+                <div class="skill-track" role="progressbar" aria-valuenow="90" aria-valuemin="0" aria-valuemax="100" aria-label="Database Optimization 90%">
+                  <div class="skill-bar" data-width="90"></div>
+                </div>
+              </li>
+              <li class="skill-item">
+                <div class="skill-label-row">
+                  <span class="skill-name">Event-Driven Architectures</span>
+                  <span class="skill-pct">88%</span>
+                </div>
+                <div class="skill-track" role="progressbar" aria-valuenow="88" aria-valuemin="0" aria-valuemax="100" aria-label="Event-Driven Architectures 88%">
+                  <div class="skill-bar" data-width="88"></div>
+                </div>
+              </li>
+              <li class="skill-item">
+                <div class="skill-label-row">
+                  <span class="skill-name">Concurrency &amp; Race Condition Handling</span>
+                  <span class="skill-pct">92%</span>
+                </div>
+                <div class="skill-track" role="progressbar" aria-valuenow="92" aria-valuemin="0" aria-valuemax="100" aria-label="Concurrency and Race Condition Handling 92%">
+                  <div class="skill-bar" data-width="92"></div>
+                </div>
+              </li>
+            </ul>
+          </div>
+
+          <!-- ── Cluster 2: Web3 & DeFi ── -->
+          <div class="skill-cluster" data-sk-delay="100">
+            <div class="cluster-icon" aria-hidden="true">
+              <svg width="32" height="32" viewBox="0 0 32 32" fill="none">
+                <polygon points="16,3 29,10 29,22 16,29 3,22 3,10" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"/>
+                <circle cx="16" cy="16" r="4" stroke="currentColor" stroke-width="1.4"/>
+                <line x1="16" y1="3"  x2="16" y2="12" stroke="currentColor" stroke-width="0.9"/>
+                <line x1="16" y1="20" x2="16" y2="29" stroke="currentColor" stroke-width="0.9"/>
+                <line x1="3"  y1="10" x2="12" y2="14" stroke="currentColor" stroke-width="0.9"/>
+                <line x1="20" y1="18" x2="29" y2="22" stroke="currentColor" stroke-width="0.9"/>
+                <line x1="3"  y1="22" x2="12" y2="18" stroke="currentColor" stroke-width="0.9"/>
+                <line x1="20" y1="14" x2="29" y2="10" stroke="currentColor" stroke-width="0.9"/>
+              </svg>
+            </div>
+            <h3 class="cluster-title">Advanced Web3 &amp; DeFi</h3>
+            <ul class="skill-list">
+              <li class="skill-item">
+                <div class="skill-label-row">
+                  <span class="skill-name">Smart Contract Logic &amp; Auditing</span>
+                  <span class="skill-pct">87%</span>
+                </div>
+                <div class="skill-track" role="progressbar" aria-valuenow="87" aria-valuemin="0" aria-valuemax="100" aria-label="Smart Contract Logic 87%">
+                  <div class="skill-bar" data-width="87"></div>
+                </div>
+              </li>
+              <li class="skill-item">
+                <div class="skill-label-row">
+                  <span class="skill-name">P2P Escrow Architectures</span>
+                  <span class="skill-pct">94%</span>
+                </div>
+                <div class="skill-track" role="progressbar" aria-valuenow="94" aria-valuemin="0" aria-valuemax="100" aria-label="P2P Escrow Architectures 94%">
+                  <div class="skill-bar" data-width="94"></div>
+                </div>
+              </li>
+              <li class="skill-item">
+                <div class="skill-label-row">
+                  <span class="skill-name">Exchange API Integration</span>
+                  <span class="skill-pct">91%</span>
+                </div>
+                <div class="skill-track" role="progressbar" aria-valuenow="91" aria-valuemin="0" aria-valuemax="100" aria-label="Exchange API Integration 91%">
+                  <div class="skill-bar" data-width="91"></div>
+                </div>
+              </li>
+              <li class="skill-item">
+                <div class="skill-label-row">
+                  <span class="skill-name">Mining Cluster Orchestration</span>
+                  <span class="skill-pct">85%</span>
+                </div>
+                <div class="skill-track" role="progressbar" aria-valuenow="85" aria-valuemin="0" aria-valuemax="100" aria-label="Mining Cluster Orchestration 85%">
+                  <div class="skill-bar" data-width="85"></div>
+                </div>
+              </li>
+            </ul>
+          </div>
+
+          <!-- ── Cluster 3: Systems Architecture ── -->
+          <div class="skill-cluster" data-sk-delay="200">
+            <div class="cluster-icon" aria-hidden="true">
+              <svg width="32" height="32" viewBox="0 0 32 32" fill="none">
+                <rect x="12" y="3"  width="8" height="8" rx="1.5" stroke="currentColor" stroke-width="1.4"/>
+                <rect x="3"  y="22" width="8" height="8" rx="1.5" stroke="currentColor" stroke-width="1.4"/>
+                <rect x="21" y="22" width="8" height="8" rx="1.5" stroke="currentColor" stroke-width="1.4"/>
+                <line x1="16" y1="11" x2="16" y2="19" stroke="currentColor" stroke-width="1.4"/>
+                <line x1="16" y1="19" x2="7"  y2="22" stroke="currentColor" stroke-width="1.4"/>
+                <line x1="16" y1="19" x2="25" y2="22" stroke="currentColor" stroke-width="1.4"/>
+                <circle cx="16" cy="19" r="2.5" fill="currentColor"/>
+              </svg>
+            </div>
+            <h3 class="cluster-title">Systems Architecture</h3>
+            <ul class="skill-list">
+              <li class="skill-item">
+                <div class="skill-label-row">
+                  <span class="skill-name">Microservices &amp; Monolith Design</span>
+                  <span class="skill-pct">90%</span>
+                </div>
+                <div class="skill-track" role="progressbar" aria-valuenow="90" aria-valuemin="0" aria-valuemax="100" aria-label="Microservices and Monolith Design 90%">
+                  <div class="skill-bar" data-width="90"></div>
+                </div>
+              </li>
+              <li class="skill-item">
+                <div class="skill-label-row">
+                  <span class="skill-name">Self-Hosted Infrastructure</span>
+                  <span class="skill-pct">93%</span>
+                </div>
+                <div class="skill-track" role="progressbar" aria-valuenow="93" aria-valuemin="0" aria-valuemax="100" aria-label="Self-Hosted Infrastructure 93%">
+                  <div class="skill-bar" data-width="93"></div>
+                </div>
+              </li>
+              <li class="skill-item">
+                <div class="skill-label-row">
+                  <span class="skill-name">Performance &amp; Load Optimization</span>
+                  <span class="skill-pct">89%</span>
+                </div>
+                <div class="skill-track" role="progressbar" aria-valuenow="89" aria-valuemin="0" aria-valuemax="100" aria-label="Performance and Load Optimization 89%">
+                  <div class="skill-bar" data-width="89"></div>
+                </div>
+              </li>
+              <li class="skill-item">
+                <div class="skill-label-row">
+                  <span class="skill-name">Security-First Architecture</span>
+                  <span class="skill-pct">91%</span>
+                </div>
+                <div class="skill-track" role="progressbar" aria-valuenow="91" aria-valuemin="0" aria-valuemax="100" aria-label="Security-First Architecture 91%">
+                  <div class="skill-bar" data-width="91"></div>
+                </div>
+              </li>
+            </ul>
+          </div>
+
+          <!-- ── Cluster 4: Network Protocols ── -->
+          <div class="skill-cluster" data-sk-delay="300">
+            <div class="cluster-icon" aria-hidden="true">
+              <svg width="32" height="32" viewBox="0 0 32 32" fill="none">
+                <circle cx="16" cy="16" r="12" stroke="currentColor" stroke-width="1.4"/>
+                <path d="M16 4 C10 10 10 22 16 28" stroke="currentColor" stroke-width="1.4" fill="none"/>
+                <path d="M16 4 C22 10 22 22 16 28" stroke="currentColor" stroke-width="1.4" fill="none"/>
+                <line x1="4"  y1="16" x2="28" y2="16" stroke="currentColor" stroke-width="1.4"/>
+                <line x1="6"  y1="10" x2="26" y2="10" stroke="currentColor" stroke-width="0.9"/>
+                <line x1="6"  y1="22" x2="26" y2="22" stroke="currentColor" stroke-width="0.9"/>
+              </svg>
+            </div>
+            <h3 class="cluster-title">Network Protocols</h3>
+            <ul class="skill-list">
+              <li class="skill-item">
+                <div class="skill-label-row">
+                  <span class="skill-name">TCP/IP Deep Protocol Analysis</span>
+                  <span class="skill-pct">88%</span>
+                </div>
+                <div class="skill-track" role="progressbar" aria-valuenow="88" aria-valuemin="0" aria-valuemax="100" aria-label="TCP/IP Protocol Analysis 88%">
+                  <div class="skill-bar" data-width="88"></div>
+                </div>
+              </li>
+              <li class="skill-item">
+                <div class="skill-label-row">
+                  <span class="skill-name">APN &amp; Carrier Network Config</span>
+                  <span class="skill-pct">86%</span>
+                </div>
+                <div class="skill-track" role="progressbar" aria-valuenow="86" aria-valuemin="0" aria-valuemax="100" aria-label="APN and Carrier Network Config 86%">
+                  <div class="skill-bar" data-width="86"></div>
+                </div>
+              </li>
+              <li class="skill-item">
+                <div class="skill-label-row">
+                  <span class="skill-name">WebSocket &amp; Real-Time Systems</span>
+                  <span class="skill-pct">92%</span>
+                </div>
+                <div class="skill-track" role="progressbar" aria-valuenow="92" aria-valuemin="0" aria-valuemax="100" aria-label="WebSocket and Real-Time Systems 92%">
+                  <div class="skill-bar" data-width="92"></div>
+                </div>
+              </li>
+              <li class="skill-item">
+                <div class="skill-label-row">
+                  <span class="skill-name">HTTP/REST &amp; GraphQL APIs</span>
+                  <span class="skill-pct">96%</span>
+                </div>
+                <div class="skill-track" role="progressbar" aria-valuenow="96" aria-valuemin="0" aria-valuemax="100" aria-label="HTTP REST and GraphQL APIs 96%">
+                  <div class="skill-bar" data-width="96"></div>
+                </div>
+              </li>
+            </ul>
+          </div>
+
+        </div><!-- /skills-grid -->
+      </div>
+    </section><!-- /skills -->
+
+  </main><!-- /main-content -->
+
+
+  <!-- ═══════════════════════════════════════════════
+       CONTACT / FOOTER
+  ═══════════════════════════════════════════════ -->
+  <footer id="contact" class="contact-footer" role="contentinfo" aria-labelledby="contact-heading">
+    <div class="section-container">
+
+      <!-- Availability Badge -->
+      <div class="avail-badge" aria-live="polite">
+        <span class="avail-pulse" aria-hidden="true"></span>
+        <span>Available for Core Engineering, Enterprise Architecture, or High-Stakes Consulting.</span>
+      </div>
+
+      <h2 id="contact-heading" class="contact-title">
+        Let's Build Something Serious.
+      </h2>
+      <p class="contact-sub">
+        Whether you need an enterprise system architected from scratch, a Web3 protocol
+        engineered with precision, or a senior technical mind on your most complex
+        challenge — let's talk.
+      </p>
+
+      <!-- Contact Links -->
+      <nav class="contact-links" aria-label="Contact and social links">
+        <a
+          href="https://github.com/iammayana"
+          class="contact-link"
+          rel="noopener noreferrer"
+          target="_blank"
+          id="link-github"
+          aria-label="GitHub — iammayana"
+        >
+          <svg class="contact-icon" width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M12 0C5.374 0 0 5.373 0 12c0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23A11.509 11.509 0 0 1 12 5.803c1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576C20.566 21.797 24 17.3 24 12c0-6.627-5.373-12-12-12z"/>
+          </svg>
+          <span>GitHub</span>
+        </a>
+
+        <a
+          href="https://linkedin.com/in/iammayana"
+          class="contact-link"
+          rel="noopener noreferrer"
+          target="_blank"
+          id="link-linkedin"
+          aria-label="LinkedIn — iammayana"
+        >
+          <svg class="contact-icon" width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 0 1-2.063-2.065 2.064 2.064 0 1 1 2.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/>
+          </svg>
+          <span>LinkedIn</span>
+        </a>
+
+        <a
+          href="mailto:hello@iammayana.dev"
+          class="contact-link"
+          id="link-email"
+          aria-label="Email — hello@iammayana.dev"
+        >
+          <svg class="contact-icon" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+            <rect x="2" y="4" width="20" height="16" rx="2"/>
+            <path d="M2 7l10 7 10-7"/>
+          </svg>
+          <span>Email</span>
+        </a>
+      </nav>
+
+      <!-- Footer Bottom Bar -->
+      <div class="footer-bottom">
+        <p class="footer-copy">
+          &copy; 2024 iammayana. Engineered from the ground up. All systems operational.
+        </p>
+        <p class="footer-term-sig" aria-hidden="true">
+          <span class="term-only">root@iammayana:~# <span class="cursor-blink">█</span></span>
+        </p>
+      </div>
+
+    </div><!-- /section-container -->
+  </footer>
+
+  <script src="./app.js"></script>
+</body>
+</html>
